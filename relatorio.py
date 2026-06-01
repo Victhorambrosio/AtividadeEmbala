@@ -6,7 +6,6 @@ import sys
 ARQUIVO_CSV = 'producao_textil.csv'
 ARQUIVO_RELATORIO = 'relatorio_producao.txt'
 
-
 def gerar_relatorio():
     total_pecas = 0
     total_economia = 0.0
